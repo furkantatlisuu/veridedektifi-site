@@ -1,0 +1,14 @@
+:root { --zemin: #e6d3a3; --kagit: #fbfbf5; --murekkep: #1d2a2e; --mavi: #27408b; --kirmizi: #a3202f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--zemin); color: var(--murekkep); font: 17px/1.6 Georgia, "Times New Roman", serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+.dosya { background: var(--kagit); border-left: 5px solid var(--kirmizi); padding: 24px 28px; margin-bottom: 20px; }
+h1 { font: 700 30px/1.25 "Courier New", monospace; margin: 0 0 16px; }
+h2 { font-size: 21px; margin: 28px 0 6px; }
+a { color: var(--mavi); }
+nav a { margin-right: 18px; }
+ul { padding-left: 22px; }
+:focus-visible { outline: 3px solid var(--mavi); outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+  :root { --zemin: #1a1812; --kagit: #1e272b; --murekkep: #ebeee9; --mavi: #a5b9ff; --kirmizi: #ff8d99; }
+}
