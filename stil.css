@@ -7,6 +7,7 @@ h1 { font: 700 30px/1.25 "Courier New", monospace; margin: 0 0 16px; }
 h2 { font-size: 21px; margin: 28px 0 6px; }
 a { color: var(--mavi); }
 nav a { margin-right: 18px; }
+.dugme { display: inline-block; background: var(--mavi); color: var(--kagit); padding: 12px 22px; font-weight: 700; text-decoration: none; }
 ul { padding-left: 22px; }
 :focus-visible { outline: 3px solid var(--mavi); outline-offset: 2px; }
 @media (prefers-color-scheme: dark) {
